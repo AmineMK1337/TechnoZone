@@ -2,6 +2,9 @@
 
 Application web full-stack avec React (frontend) et Node.js/Express (backend) connectée à MySQL.
 
+# Demo
+https://drive.google.com/file/d/1D3rofx_JBN2Zc2F-XW-OKBDni-ifZcgP/view?usp=sharing
+
 ## 📋 Table des matières
 
 - [Prérequis](#prérequis)
